@@ -2,15 +2,6 @@
 
 This repository provides starter templates, styles and options for Aptoma DrEdition LayoutPreview.
 
-## Where changes belong
-
-| Change | Repository |
-| --- | --- |
-| Print folios, running headers and section markers | [folio-nordjyske](https://github.com/aptoma-ext/folio-nordjyske) |
-| Generic LayoutPreview starter components, tools and options | This repository |
-| Nordjyske print article templates, bylines, typography and layout rules | [lp-assets-nordjyske](https://github.com/aptoma-ext/lp-assets-nordjyske) |
-| Print front-page mastheads, edition details and section or publication styles | [pfp-assets-nordjyske](https://github.com/aptoma-ext/pfp-assets-nordjyske) |
-| Sphynx digital front-page teasers, typography and responsive layout | [front-page-assets-nordjyske](https://github.com/aptoma-ext/front-page-assets-nordjyske) |
 
 ## Working here
 
